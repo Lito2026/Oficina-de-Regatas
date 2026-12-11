@@ -1,0 +1,82 @@
+<!DOCTYPE html>
+<html lang="es">
+    <head>
+        <meta charset="utf-8"/>
+        <meta content="width=device-width,initial-scale=1,viewport-fit=cover" name="viewport"/>
+        <meta content="#063369" name="theme-color"/>
+        <meta content="yes" name="apple-mobile-web-app-capable"/>
+        <link href="images/icon-192.png" rel="icon"/>
+        <link href="manifest.json" rel="manifest"/>
+        <link href="images/icon-192.png" rel="apple-touch-icon"/>
+        <link href="styles.css" rel="stylesheet"/>
+        <title>
+            Oficina de regatas
+        </title>
+        <script defer="" src="app.js">
+        </script>
+    <script defer src="notice.js?v=10"></script></head>
+    <body>
+        <div class="topbar">
+            <header>
+                <img alt="" height="48" src="images/icon-192.png" width="48"/>
+                <strong data-t="brand">
+                    Oficina de regatas
+                </strong>
+                <nav>
+                    <button aria-label="Español" id="es">
+                        <img alt="España" src="images/flag-es.svg"/>
+                    </button>
+                    <button aria-label="English" id="en">
+                        <img alt="United Kingdom" src="images/flag-en.svg"/>
+                    </button>
+                </nav>
+            </header>
+            <div class="top-status">
+                <span>© Angel Ruiz · V10</span>
+                <span id="offline" role="status">Disponible sin conexión*</span>
+            </div>
+        </div>
+        <main>
+            <section id="landing">
+                <img alt="Oficina de regatas" class="home-logo" src="images/icon-512.png"/>
+                <h1 data-t="toolsTitle"></h1>
+                <h2 class="choose" data-t="whatDo"></h2>
+                <div class="cards" id="toolCards"></div>
+            </section>
+            <section id="signals" hidden>
+                <button class="secondary" id="signalsBack" data-t="back"></button>
+                <div class="page-brand">
+                    <img alt="" class="home-logo" src="images/icon-512.png"/>
+                    <h2 data-t="tag"></h2>
+                </div>
+                <h1 class="choose" data-t="signalTitle"></h1>
+                <div class="cards" id="signalCards"></div>
+            </section>
+            <section id="signalDetail" hidden>
+                <button class="secondary" id="detailBack" data-t="back"></button>
+                <div class="page-brand">
+                    <img alt="" class="home-logo" src="images/icon-512.png"/>
+                    <h2 data-t="tag"></h2>
+                </div>
+                <h1 class="choose" id="detailTitle"></h1>
+                <div class="panel">
+                    <div class="signal-images" id="detailImages"></div>
+                    <div class="signal-sounds" id="detailSounds" hidden></div>
+                    <div class="signal-situations" id="detailSituations"></div>
+                    <div class="guidance signal-copy" id="detailText"></div>
+                </div>
+            </section>
+            
+            <section id="ics" hidden>
+                <button class="secondary" id="icsBack" data-t="back"></button>
+                <div class="page-brand"><img alt="" class="home-logo" src="images/icon-512.png"/><h2 data-t="tag"></h2></div>
+                <h1 class="choose" data-t="icsTitle"></h1>
+                <div class="panel"><a href="images/ics-chart.svg" target="_blank" rel="noopener"><img class="ics-chart" src="images/ics-chart.svg" alt="C.I.S. / I.C.S. — INTERCO"/></a></div>
+            </section>
+            
+            
+            <section id="notice" hidden><button class="secondary" id="noticeBack" data-t="back"></button><div class="page-brand"><img class="home-logo" src="images/icon-512.png" alt=""><h2 data-t="tag"></h2></div><h1 class="choose" data-t="noticeTitle"></h1><div class="panel"><div class="notice-form"><h2>Aviso<br><i>Notice</i></h2><label class="notice-date">Fecha / Date<input id="notice-date" type="date" maxlength="100"></label><label class="notice-time">Hora / Time<input id="notice-time" type="time" maxlength="100"></label><label class="notice-number">Número / Number<input id="notice-number" type="text" maxlength="100"></label><label class="notice-from">De / From<input id="notice-from" type="text" maxlength="100"></label><label class="notice-to">A / To<input id="notice-to" type="text" maxlength="100"></label><label class="notice-body">Texto del aviso / Notice text<textarea id="notice-body" rows="14"></textarea></label><label class="notice-name">Nombre / Name<input id="notice-name" type="text" maxlength="100"></label><label class="notice-signature">Firma / Signature<input id="notice-signature" type="text" maxlength="100"></label></div><div class="notice-actions"><button id="notice-print" data-t="noticePrint"></button><button id="notice-save" data-t="noticeSave"></button><button id="notice-share" data-t="noticeShare"></button></div></div></section><section id="protest" hidden><button class="secondary" id="protestBack" data-t="back"></button><div class="page-brand"><img class="home-logo" src="images/icon-512.png" alt=""><h2 data-t="tag"></h2></div><h1 class="choose" data-t="protestTitle"></h1><div class="panel"><div class="notice-form protest-form"><h2 id="protest-heading"></h2><label class="protest-date"><span id="protest-label-date"></span><input id="protest-date" type="date" maxlength="100"></label><label class="protest-time"><span id="protest-label-time"></span><input id="protest-time" type="time" maxlength="100"></label><label class="protest-class"><span id="protest-label-class"></span><input id="protest-class" type="text" maxlength="100"></label><label class="protest-race"><span id="protest-label-race"></span><input id="protest-race" type="text" maxlength="100"></label><label class="protest-limit"><span id="protest-label-limit"></span><input id="protest-limit" type="time" maxlength="100"></label><label class="protest-name"><span id="protest-label-name"></span><input id="protest-name" type="text" maxlength="100"></label><label class="protest-signature"><span id="protest-label-signature"></span><input id="protest-signature" type="text" maxlength="100"></label></div><div class="notice-actions"><button id="protest-print" data-t="noticePrint"></button><button id="protest-save" data-t="noticeSave"></button><button id="protest-share" data-t="noticeShare"></button></div></div></section><button data-t="install" hidden="" id="install">
+            </button>
+        </main>
+    <div id="notice-print-area"></div></body>
+</html>
