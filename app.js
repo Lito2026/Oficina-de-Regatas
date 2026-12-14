@@ -114,7 +114,7 @@ const signals = [
     "en": {
       "label": "Indicate a Postponement",
       "title": "Indicate a Postponement",
-      "flag": "CODE",
+      "flag": "ANSWERING PENNANT",
       "paragraphs": [
         "By displaying the AP pennant, races not started are postponed. The warning signal will be made 1 minute after removal unless at that time the race is postponed again or abandoned.",
         "Display with two sounds and remove with one sound.",
@@ -138,7 +138,7 @@ const signals = [
     "es": {
       "label": "Indicar No más pruebas hoy",
       "title": "Indicar No más pruebas hoy",
-      "flag": "INTELIGENCIA sobre A",
+      "flag": "INTELIGENCIA sobre A-ALPHA",
       "paragraphs": [
         "Izando el Gallardete de Inteligencia sobre la letra A del C.I.S., indicas que Se aplazan las pruebas no comenzadas. No hay más pruebas hoy.",
         "Se iza acompañado de dos pitadas."
@@ -147,7 +147,7 @@ const signals = [
     "en": {
       "label": "Indicate No More Races Today",
       "title": "Indicate No More Races Today",
-      "flag": "AP over A",
+      "flag": "AP over A-ALPHA",
       "paragraphs": [
         "By displaying the AP pennant over flag A of the ICS, races not started are postponed. No more racing today.",
         "Display with two sounds."
@@ -169,7 +169,7 @@ const signals = [
     "es": {
       "label": "Indicar Obligación de usar dispositivos personales de flotación",
       "title": "Indicar Obligación de usar dispositivos personales de flotación",
-      "flag": "Y",
+      "flag": "Y-YANKEE",
       "paragraphs": [
         "Izando la bandera de la letra Y del C.I.S., indicas que es Obligatorio usar dispositivos personales de flotación.",
         "Esta señal se iza, cuando una clase en sus reglas de clase, no tiene el dispositivo de flotación como obligatorio.",
@@ -179,7 +179,7 @@ const signals = [
     "en": {
       "label": "Indicate Mandatory Use of Personal Flotation Devices",
       "title": "Indicate Mandatory Use of Personal Flotation Devices",
-      "flag": "Y",
+      "flag": "Y-YANKEE",
       "paragraphs": [
         "By displaying flag Y of the ICS, you indicate that personal flotation devices must be worn.",
         "This signal is displayed when a class does not make flotation devices mandatory in its class rules.",
@@ -202,7 +202,7 @@ const signals = [
     "es": {
       "label": "Indicar que se puede salir al agua",
       "title": "Indicar que se puede salir al agua",
-      "flag": "D",
+      "flag": "D-DELTA",
       "paragraphs": [
         "Izando la bandera de la letra D del C.I.S., indicas que los regatistas pueden dirigirse al área de regatas.",
         "Para usar esta señal, ha de estar indicada en las instrucciones de regata.",
@@ -213,7 +213,7 @@ const signals = [
     "en": {
       "label": "Indicate Permission to Go Afloat",
       "title": "Indicate Permission to Go Afloat",
-      "flag": "D",
+      "flag": "D-DELTA",
       "paragraphs": [
         "By displaying flag D of the ICS, you indicate that sailors may proceed to the racing area.",
         "To use this signal, it must be specified in the sailing instructions.",
@@ -348,9 +348,9 @@ if (typeof document !== 'undefined') {
     function drawSignals() {
         $('toolCards').replaceChildren(
             makeCard(t('signalTitle'), 'mastil.webp', () => showPage('signals')),
-            makeCard(t('icsTitle'), 'ics-chart.svg', () => showPage('ics')),
             makeCard(t('noticeTitle'), 'l.webp', () => showPage('notice')),
-            makeCard(t('protestTitle'), 'b.webp', () => showPage('protest'))
+            makeCard(t('protestTitle'), 'B-Reloj.webp', () => showPage('protest')),
+            makeCard(t('icsTitle'), 'CIS.webp', () => showPage('ics'))
         );
         $('signalCards').replaceChildren();
         for (const signal of signals) {

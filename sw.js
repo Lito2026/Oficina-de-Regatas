@@ -1,12 +1,12 @@
 // Caché y funcionamiento sin conexión
-const CACHE = 'oficina-regatas-v10-1';
+const CACHE = 'oficina-regatas-v12-1';
 const FILES = [
     "./",
     "./index.html",
     "./styles.css",
     "./app.js",
-    "./notice.js?v=10",
-    "./images/b.webp",
+    "./notice.js?v=11",
+    "./images/B-Reloj.webp",
     "./templates/notice-en.png",
     "./templates/protest-es.png",
     "./templates/protest-en.png",
@@ -22,7 +22,7 @@ const FILES = [
     "./images/flag-es.svg",
     "./images/icon-192.png",
     "./images/icon-512.png",
-    "./images/ics-chart.svg",
+    "./images/CIS.webp",
     "./images/l-sound.webp",
     "./images/l.webp",
     "./images/mastil.webp",
